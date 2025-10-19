@@ -1,0 +1,11 @@
+C:\Users\Acer\Documents\IM2\SimCardRegistrationForm\SimCardRegistrationForm\bin\Debug\SimCardRegistrationForm.exe.config
+C:\Users\Acer\Documents\IM2\SimCardRegistrationForm\SimCardRegistrationForm\bin\Debug\SimCardRegistrationForm.exe
+C:\Users\Acer\Documents\IM2\SimCardRegistrationForm\SimCardRegistrationForm\bin\Debug\SimCardRegistrationForm.pdb
+C:\Users\Acer\Documents\IM2\SimCardRegistrationForm\SimCardRegistrationForm\obj\Debug\SimCardRegistrationForm.csproj.AssemblyReference.cache
+C:\Users\Acer\Documents\IM2\SimCardRegistrationForm\SimCardRegistrationForm\obj\Debug\SimCardRegistrationForm.Form1.resources
+C:\Users\Acer\Documents\IM2\SimCardRegistrationForm\SimCardRegistrationForm\obj\Debug\SimCardRegistrationForm.Properties.Resources.resources
+C:\Users\Acer\Documents\IM2\SimCardRegistrationForm\SimCardRegistrationForm\obj\Debug\SimCardRegistrationForm.csproj.GenerateResource.cache
+C:\Users\Acer\Documents\IM2\SimCardRegistrationForm\SimCardRegistrationForm\obj\Debug\SimCardRegistrationForm.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Documents\IM2\SimCardRegistrationForm\SimCardRegistrationForm\obj\Debug\SimCardRegistrationForm.exe
+C:\Users\Acer\Documents\IM2\SimCardRegistrationForm\SimCardRegistrationForm\obj\Debug\SimCardRegistrationForm.pdb
+C:\Users\Acer\Documents\IM2\SimCardRegistrationForm\SimCardRegistrationForm\obj\Debug\SimCardRegistrationForm.Form2.resources
